@@ -22,13 +22,13 @@ A Python script to copy all files from one folder to another in alphabetical ord
 
 1. Clone the repo:
 ```
-   git clone https://github.com/HimC29/File-Copier.git
-   cd File-Copier
+git clone https://github.com/HimC29/File-Copier.git
+cd File-Copier
 ```
 
 2. Run the script:
 ```
-   python3 file_copier.py
+python3 file_copier.py
 ```
 
 3. Follow the prompts:
